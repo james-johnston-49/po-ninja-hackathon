@@ -1,0 +1,4 @@
+{"name":"po-planner","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"vite build"},
+"dependencies":{"@supabase/supabase-js":"^2.45.0","canvas-confetti":"^1.9.3","pinia":"^2.2.0","vue":"^3.5.0","vue-router":"^4.4.0"},
+"devDependencies":{"@tailwindcss/vite":"^4.0.0","@vitejs/plugin-vue":"^5.2.0","tailwindcss":"^4.0.0","vite":"^6.0.0"}}
